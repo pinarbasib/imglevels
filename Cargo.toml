@@ -1,0 +1,10 @@
+[package]
+name = "imglevels"
+version = "0.1.0"
+edition = "2024"
+description = "Batch-adjust image black and white levels from a reference image or manual range."
+
+[dependencies]
+clap = { version = "4", features = ["derive"] }
+image = { version = "0.25", default-features = false, features = ["png", "jpeg", "webp"] }
+rayon = "1"
